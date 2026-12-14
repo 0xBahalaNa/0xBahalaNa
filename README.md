@@ -2,15 +2,13 @@
 
 ## About Me
 
-I was a sworn officer for years, using public safety technology in the field. Then I did Identity Governance at a financial services company: privileged access monitoring, user access reviews, RBAC analysis. Now I do product support at a FedRAMP High public safety software company, and I build the compliance tooling for systems like the ones I used in the field.
+I was a sworn officer for years, using public safety technology in the field. Then I did Identity Governance at a financial services company: privileged access monitoring, user access reviews, RBAC analysis. Now I do product support at a FedRAMP High public safety software company, and I turn audit evidence into a query-able data product.
 
 I write open-source Python and AWS tools for evidence collection, continuous monitoring, policy-as-code, and compliance-as-code. Mapped to SOC 2, ISO 27001:2022, NIST 800-53 Rev 5, FedRAMP High, and CJIS v6.1. I build with AI agent workflows and MCP integrations: one model writes the code, a separate model audits the diff before anything gets committed.
 
-**Open to:** GRC Engineer | Security Compliance Engineer | Identity Governance Engineer | Compliance Data Engineer
-
 **Frameworks:** SOC 2 | ISO 27001:2022 | NIST 800-53 Rev 5 | FedRAMP High | CJIS Security Policy v6.1 | NIST CSF 2.0
 
-**Certifications:** CGE-P | SSCP | CySA+ | PenTest+ | Security+
+**Certifications:** CGE-P | CGE-AUD | SSCP | CySA+ | PenTest+ | Security+
 
 ## What I'm Building
 
@@ -88,4 +86,4 @@ Seven leads. Three federal, three commercial, and one that sits across both. The
 
 ## Where to Find Me
 
-[Portfolio](https://luigicarpio.dev) | [AI Policy](https://luigicarpio.dev/ai-policy) | [LinkedIn](https://www.linkedin.com/in/luigi-carpio) | [X](https://x.com/0xBahalaNa) | [Medium](https://medium.com/@0xBahalaNa) | [HackTheBox](https://app.hackthebox.com/public/users/1843403)
+[Portfolio](https://luigicarpio.dev) | [AI Policy](https://luigicarpio.dev/ai-policy) | [LinkedIn](https://www.linkedin.com/in/luigi-carpio) | [X](https://x.com/0xBahalaNa) | [GRC Engineering Club](https://github.com/GRCEngClub/directory/blob/main/engineers/0xBahalaNa.md) | [Medium](https://medium.com/@0xBahalaNa) | [HackTheBox](https://app.hackthebox.com/public/users/1843403)
